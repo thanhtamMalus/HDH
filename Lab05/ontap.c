@@ -6,9 +6,12 @@
 ######################################*/
 // gcc ontap.c -o ontap -lpthread -lrt
 //
-// (a) w = x1*x2      (b) v = x3*x4
-// (c) y = v*x5       (d) z = v*x6
-// (e) y = w*y        (f) z = w*z
+// (a) w = x1*x2      
+// (b) v = x3*x4
+// (c) y = v*x5       
+// (d) z = v*x6
+// (e) y = w*y        
+// (f) z = w*z
 // (g) ans = y+z
 //
 // Moi lenh chay tren 1 thread. Moi semaphore (khoi tao 0) la 1 tin hieu
